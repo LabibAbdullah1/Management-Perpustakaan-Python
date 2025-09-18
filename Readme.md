@@ -5,6 +5,10 @@
 ##### Kode inti dari proyek ini berpusat pada interaksi antara tiga kelas utama. Kelas Buku berfungsi sebagai cetak biru (blueprint) untuk objek buku, menyimpan atribut seperti judul, penulis, tahun terbit, dan stok. Kelas Anggota merepresentasikan pengguna sistem, dengan atribut seperti nama, ID, dan daftar buku yang sedang dipinjam; kelas ini juga memiliki metode untuk meminjam dan mengembalikan buku. Selanjutnya, kelas Perpustakaan berperan sebagai controller utama yang mengelola koleksi buku dan anggota. Di dalamnya, terdapat metode untuk menambah buku dan anggota, mencari entitas berdasarkan kriteria tertentu, dan menampilkan daftar lengkap buku serta anggota. Data awal untuk buku dan anggota disimpan dalam bentuk list of tuples, yang kemudian diinisialisasi menjadi objek-objek kelas terkait.
 
 ### Prosedur Pengoperasian
-##### Untuk menjalankan program ini, pastikan Anda telah menginstal dependensi yang diperlukan. Pustaka prettytable dapat diinstal menggunakan pip install prettytable. 
-``` pip install prettytable ```
+##### Untuk menjalankan program ini, pastikan Anda telah menginstal dependensi yang diperlukan. Pustaka prettytable dapat diinstal menggunakan  
+``` 
+
+pip install prettytable 
+
+```
 ##### Setelah dependensi terpenuhi, program dapat dieksekusi langsung melalui terminal Python. Antarmuka berbasis teks akan muncul, menyediakan menu utama dengan opsi untuk login, registrasi, atau keluar. Pengguna dapat mendaftar sebagai anggota baru dengan nama, ID, dan kata sandi, atau masuk menggunakan kredensial yang telah disediakan. Setelah login, menu utama akan berubah, memungkinkan pengguna untuk meminjam atau mengembalikan buku, serta melihat daftar buku dan anggota yang tersedia. Jika ID anggota yang digunakan adalah admin (1415), pengguna juga memiliki otoritas untuk menambahkan buku baru ke dalam koleksi perpustakaan.
